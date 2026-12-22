@@ -1,0 +1,27 @@
+\documentclass[tikz,border=4pt]{standalone}
+\usepackage{amsmath}\usepackage{bm}
+\definecolor{usercolor}{RGB}{30,90,160}\definecolor{aicolor}{RGB}{0,130,120}
+\begin{document}
+\begin{tikzpicture}[scale=0.72]
+\begin{scope}
+\draw[->, gray] (-2,0) -- (3,0) node[right, black] {\scriptsize $\beta_1$};
+\draw[->, gray] (0,-1.8) -- (0,3.3) node[above, black] {\scriptsize $\beta_2$};
+\fill[usercolor!25, draw=usercolor, thick] (1.2,0) -- (0,1.2) -- (-1.2,0) -- (0,-1.2) -- cycle;
+\foreach \r in {0.5,1.1,1.678}
+  \draw[red!70!black, rotate around={-35:(0.6,1.8)}] (0.6,1.8) ellipse ({1.0*\r} and {0.5*\r});
+\fill (0.6,1.8) circle (1.5pt) node[right] {\scriptsize $\widehat{\bm{\beta}}$};
+\fill[usercolor] (0,1.2) circle (2.2pt);
+\node at (0.5,-2.3) {\small Lasso: $|\beta_1| + |\beta_2| \leq s$};
+\end{scope}
+\begin{scope}[xshift=7.5cm]
+\draw[->, gray] (-2,0) -- (3,0) node[right, black] {\scriptsize $\beta_1$};
+\draw[->, gray] (0,-1.8) -- (0,3.3) node[above, black] {\scriptsize $\beta_2$};
+\fill[usercolor!25, draw=usercolor, thick] (0,0) circle (1.2);
+\foreach \r in {0.5,0.9,1.315}
+  \draw[red!70!black, rotate around={-35:(0.6,1.8)}] (0.6,1.8) ellipse ({1.0*\r} and {0.5*\r});
+\fill (0.6,1.8) circle (1.5pt) node[right] {\scriptsize $\widehat{\bm{\beta}}$};
+\fill[usercolor] (0.539,1.072) circle (2.2pt);
+\node at (0.5,-2.3) {\small Ridge: $\beta_1^2 + \beta_2^2 \leq s$};
+\end{scope}
+\end{tikzpicture}
+\end{document}

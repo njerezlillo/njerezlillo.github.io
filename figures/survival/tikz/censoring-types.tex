@@ -1,0 +1,35 @@
+\documentclass[tikz,border=4pt]{standalone}
+\usepackage{amsmath}\usepackage{bm}
+\definecolor{usercolor}{RGB}{30,90,160}\definecolor{aicolor}{RGB}{0,130,120}
+\begin{document}
+\begin{tikzpicture}[x=0.40cm,y=0.72cm]
+\fill[aicolor!20] (10,2.82) rectangle (12,3.18);
+\fill[aicolor!20] (0,1.82) rectangle (4,2.18);
+\fill[aicolor!20] (4,0.82) rectangle (8,1.18);
+\draw[->] (0,0) -- (12.3,0) node[right] {\scriptsize Time};
+\foreach \x in {0,2,4,6,8,10} \draw (\x,0.08) -- (\x,-0.08) node[below] {\scriptsize \x};
+\draw[dashed, gray] (10,0) -- (10,4.6) node[above] {\scriptsize End of study};
+\draw[dashed, gray] (0,0) -- (0,4.6) node[above] {\scriptsize Start};
+\node[left] at (-0.3,4) {\scriptsize Observed};
+\draw[usercolor, thick] (0,4) -- (6,4);
+\node at (6,4) {\large $\times$};
+\node[above] at (6,4.1) {\scriptsize $t = 6$};
+\node[left] at (-0.3,3) {\scriptsize Right};
+\draw[usercolor, thick] (0,3) -- (10,3);
+\draw[usercolor, thick, dashed, ->] (10,3) -- (12,3);
+\fill[red!75!black] (10,3) circle (3pt);
+\node[fill=aicolor!20, inner sep=1pt] at (11,3) {\scriptsize ?};
+\node[left] at (-0.3,2) {\scriptsize Left};
+\draw[usercolor, thick, dashed] (0,2) -- (4,2);
+\node[fill=aicolor!20, inner sep=1pt] at (2,2) {\scriptsize ?};
+\fill[red!75!black] (4,2) circle (3pt);
+\node[left] at (-0.3,1) {\scriptsize Interval};
+\draw[usercolor, thick] (0,1) -- (4,1);
+\draw[usercolor, thick, dashed] (4,1) -- (8,1);
+\node[fill=aicolor!20, inner sep=1pt] at (6,1) {\scriptsize ?};
+\fill[red!75!black] (4,1) circle (3pt);
+\fill[red!75!black] (8,1) circle (3pt);
+\node[above] at (4,1.15) {\scriptsize $L = 4$};
+\node[above] at (8,1.15) {\scriptsize $R = 8$};
+\end{tikzpicture}
+\end{document}

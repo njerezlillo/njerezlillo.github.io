@@ -42,32 +42,179 @@
     "text": "Presentations\n\n70ª Reunião Anual da RBras — Campinas, Brazil (November 2026)\nXLVIII Jornadas Nacionales de Estadística 2026 — Valparaíso, Chile (October 2026)\nIX Meeting of the UFBA Graduate Program in Mathematics — Salvador, Brazil (November 2024)\nXV Congreso Latinoamericano de Sociedades de Estadística — Santiago de Cali, Colombia (October 2023)\nXLVI Jornadas Nacionales de Estadística — Puerto Varas, Chile (October 2019)\nJornadas de Estadística de la Universidad del Biobío — Concepción, Chile (January 2019)"
   },
   {
-    "objectID": "research.html",
-    "href": "research.html",
-    "title": "",
+    "objectID": "survival.html",
+    "href": "survival.html",
+    "title": "A Short Introduction to Survival Analysis",
     "section": "",
-    "text": "Jerez-Lillo, N. , Rodrigues, F., Ferreira, P. & Ramos, P. (2026). Bias reduction and goodness-of-fit in discrete power-law models. Journal of Statistical Computation and Simulation, 1–35. DOI: 10.1080/00949655.2026.2757097\nda Silva, M., Jerez-Lillo, N. , Ferreira, P. & Fiaccone, R. (2026). Geographically weighted regression for overdispersed count data based on the Bell distribution: An application to traffic data in Brazil. Computational Statistics, 41(145). DOI: 10.1007/s00180-026-01814-7\nJerez-Lillo, N. , Romero, I., Quispe, L., Peñaloza, F. & Ramos, P. (2026). A unification approach in semi-parametric piecewise models. Journal of Applied Statistics, 1–24. DOI: 10.1080/02664763.2026.2621269\nJerez-Lillo, N., Tapia, A., Lachos, V. & Ramos, P. (2025). A new semi-parametric power-law regression model with long-term survival, change point detection and regularization. Statistics in Medicine, 44(6), e70043. DOI: 10.1002/sim.70043\nTojeiro, C., Tomazella, V., Jerez-Lillo, N.  & Ramos, P. (2025). The Defective Beta-Gompertz Distribution for Cure Rate Regression Models. Journal of Statistical Theory and Practice, 19(1), 19. DOI: 10.1007/s42519-025-00434-6\nMoala, F., Moala, A., Jerez-Lillo, N.  & Ramos, P. (2024). Selection of objective priors for Gumbel distribution parameters with application to maximum rainfall data. REVSTAT – Statistical Journal, accepted. DOI: 10.57805/revstat.vi.648\nSoares, V., Jerez-Lillo, N., Ferreira, P. & Ramos, P. (2024). Improved process capability assessment through semiparametric piecewise modeling. Journal of Statistical Computation and Simulation, 94(14), 3063–3092. DOI: 10.1080/00949655.2024.2366364\nRamos, P., Jerez-Lillo, N., Segovia, F., Egbon, O. & Louzada, F. (2024). Power-law distribution in pieces: a semi-parametric approach with change point detection. Statistics and Computing, 34(1), 16. DOI: 10.1007/s11222-023-10336-x\nLagos-Álvarez, B., Jerez-Lillo, N., Navarrete, J.P., Figueroa-Zúñiga, J. & Leiva, V. (2022). A Type I Generalized Logistic Distribution: Solving Its Estimation Problems with a Bayesian Approach and Numerical Applications Based on Simulated and Engineering Data. Symmetry, 14(4), 655. DOI: 10.3390/sym14040655\nJerez-Lillo, N. , Lagos-Álvarez, B., Muñoz Gutiérrez, J., Figueroa-Zúñiga, J. & Leiva, V. (2022). A statistical analysis for the epidemiological surveillance of COVID-19 in Chile. Signa Vitae, 18(2), 19–30. DOI: 10.22514/sv.2021.130\n\n\n Corresponding author."
+    "text": "TipDisclaimer\n\n\n\nBefore you start, some familiarity with statistical inference is recommended. Lectures 13 and 14 of this course provide a good refresher."
   },
   {
-    "objectID": "research.html#list-of-papers",
-    "href": "research.html#list-of-papers",
-    "title": "",
-    "section": "",
-    "text": "Jerez-Lillo, N. , Rodrigues, F., Ferreira, P. & Ramos, P. (2026). Bias reduction and goodness-of-fit in discrete power-law models. Journal of Statistical Computation and Simulation, 1–35. DOI: 10.1080/00949655.2026.2757097\nda Silva, M., Jerez-Lillo, N. , Ferreira, P. & Fiaccone, R. (2026). Geographically weighted regression for overdispersed count data based on the Bell distribution: An application to traffic data in Brazil. Computational Statistics, 41(145). DOI: 10.1007/s00180-026-01814-7\nJerez-Lillo, N. , Romero, I., Quispe, L., Peñaloza, F. & Ramos, P. (2026). A unification approach in semi-parametric piecewise models. Journal of Applied Statistics, 1–24. DOI: 10.1080/02664763.2026.2621269\nJerez-Lillo, N., Tapia, A., Lachos, V. & Ramos, P. (2025). A new semi-parametric power-law regression model with long-term survival, change point detection and regularization. Statistics in Medicine, 44(6), e70043. DOI: 10.1002/sim.70043\nTojeiro, C., Tomazella, V., Jerez-Lillo, N.  & Ramos, P. (2025). The Defective Beta-Gompertz Distribution for Cure Rate Regression Models. Journal of Statistical Theory and Practice, 19(1), 19. DOI: 10.1007/s42519-025-00434-6\nMoala, F., Moala, A., Jerez-Lillo, N.  & Ramos, P. (2024). Selection of objective priors for Gumbel distribution parameters with application to maximum rainfall data. REVSTAT – Statistical Journal, accepted. DOI: 10.57805/revstat.vi.648\nSoares, V., Jerez-Lillo, N., Ferreira, P. & Ramos, P. (2024). Improved process capability assessment through semiparametric piecewise modeling. Journal of Statistical Computation and Simulation, 94(14), 3063–3092. DOI: 10.1080/00949655.2024.2366364\nRamos, P., Jerez-Lillo, N., Segovia, F., Egbon, O. & Louzada, F. (2024). Power-law distribution in pieces: a semi-parametric approach with change point detection. Statistics and Computing, 34(1), 16. DOI: 10.1007/s11222-023-10336-x\nLagos-Álvarez, B., Jerez-Lillo, N., Navarrete, J.P., Figueroa-Zúñiga, J. & Leiva, V. (2022). A Type I Generalized Logistic Distribution: Solving Its Estimation Problems with a Bayesian Approach and Numerical Applications Based on Simulated and Engineering Data. Symmetry, 14(4), 655. DOI: 10.3390/sym14040655\nJerez-Lillo, N. , Lagos-Álvarez, B., Muñoz Gutiérrez, J., Figueroa-Zúñiga, J. & Leiva, V. (2022). A statistical analysis for the epidemiological surveillance of COVID-19 in Chile. Signa Vitae, 18(2), 19–30. DOI: 10.22514/sv.2021.130\n\n\n Corresponding author."
+    "objectID": "survival.html#what-is-survival-analysis",
+    "href": "survival.html#what-is-survival-analysis",
+    "title": "A Short Introduction to Survival Analysis",
+    "section": "1.1 What is survival analysis?",
+    "text": "1.1 What is survival analysis?\nSurvival analysis is the branch of statistics that studies the time until an event occurs, such as death, machine failure or a customer cancelling a subscription.\nThe response variable is a non-negative random variable \\(T\\), and the goal is to describe its distribution and to understand how covariates affect it.\nIts defining feature is censoring: for some individuals the event is not observed during the study, but we still have partial information about it."
+  },
+  {
+    "objectID": "survival.html#types-of-censoring",
+    "href": "survival.html#types-of-censoring",
+    "title": "A Short Introduction to Survival Analysis",
+    "section": "1.2 Types of censoring",
+    "text": "1.2 Types of censoring\nDepending on how much we know about the true event time \\(T\\), a data point can be:\n\n\n\n\n\n\n\n\nCase\nInformation\nData\n\n\n\n\nObserved\n\\(T = 6\\)\n\\(6\\)\n\n\nRight\n\\(T &gt; 10\\)\n\\((10, +\\infty)\\)\n\n\nLeft\n\\(T \\leq 4\\)\n\\((0, 4]\\)\n\n\nInterval\n\\(4 &lt; T \\leq 8\\)\n\\((4, 8]\\)\n\n\n\nEach data point is an interval \\([L_i, R_i]\\) containing \\(T_i\\), with \\(L_i = R_i\\) for an observed event, \\(R_i = +\\infty\\) for right censoring and \\(L_i = 0\\) for left censoring."
+  },
+  {
+    "objectID": "survival.html#survival-function",
+    "href": "survival.html#survival-function",
+    "title": "A Short Introduction to Survival Analysis",
+    "section": "1.3 Survival function",
+    "text": "1.3 Survival function\nThe survival function is the probability that an individual does not experience the event by time \\(t_0\\): \\[\nS(t_0) = \\overline{F}(t_0) = \\mathbb{P}(T &gt; t_0).\n\\]\nIt is related to the distribution function \\(F(t)\\) and the density function \\(f(t)\\) through \\[\nS(t) = 1 - F(t), \\qquad f(t) = -S'(t).\n\\] Moreover, \\(S(t)\\) is a monotone decreasing function such that \\(S(0) = 1\\) and \\(S(+\\infty) = 0\\).\nThe figure below illustrates the relationship between the density and survival functions:"
+  },
+  {
+    "objectID": "survival.html#kaplanmeier-estimator",
+    "href": "survival.html#kaplanmeier-estimator",
+    "title": "A Short Introduction to Survival Analysis",
+    "section": "1.4 Kaplan–Meier estimator",
+    "text": "1.4 Kaplan–Meier estimator\nConsider a sample \\(\\mathcal{D}_n = \\{(t_i,\\delta_i);\\, i=1,\\ldots,n\\}\\) and let \\(0 = t_0 &lt; t_1 &lt; \\cdots &lt; t_k\\) be the times at which a failure occurs. For \\(t_k \\leq t\\), it can be shown that \\[\nS(t) = \\prod_{i=1}^{k} S(t_i \\mid t_{i-1}),\n\\qquad \\text{where} \\qquad S(a \\mid b) = \\mathbb{P}(T &gt; a \\mid T &gt; b).\n\\]\nThis leads to the Kaplan–Meier estimator, \\[\n\\widehat{S}_{\\text{KM}}(t) = \\prod_{i:\\, t_i \\le t} \\left(1 - \\frac{d_i}{n_i}\\right),\n\\] where \\(1 - d_i/n_i\\) estimates the probability of surviving beyond \\(t_i\\) given survival beyond \\(t_{i-1}\\), \\(d_i\\) is the number of failures observed at time \\(t_i\\), and \\(n_i\\) is the number of individuals at risk just before \\(t_i\\)."
+  },
+  {
+    "objectID": "survival.html#hazard-function",
+    "href": "survival.html#hazard-function",
+    "title": "A Short Introduction to Survival Analysis",
+    "section": "1.5 Hazard function",
+    "text": "1.5 Hazard function\nThe hazard function is the instantaneous failure rate at time \\(t\\): \\[\nh(t) = \\lim_{\\Delta t \\to 0^+}\\frac{\\mathbb{P}(t &lt; T \\leq t + \\Delta t \\mid T &gt; t)}{\\Delta t}.\n\\]\nIt is related to the survival and density functions through \\[\nh(t) = \\frac{f(t)}{S(t)} = -\\frac{d}{dt} \\log S(t).\n\\] In addition, \\(h(t) \\geq 0\\) for all \\(t \\geq 0\\), \\(\\int_0^\\infty h(t)\\, dt = +\\infty\\), and \\(h(t)\\) uniquely characterizes the distribution of \\(T\\). The model is chosen to reproduce the hazard shape seen in applications. The figure below shows the most common shapes (constant, increasing, decreasing and bathtub):"
+  },
+  {
+    "objectID": "survival.html#conceptualization",
+    "href": "survival.html#conceptualization",
+    "title": "A Short Introduction to Survival Analysis",
+    "section": "2.1 Conceptualization",
+    "text": "2.1 Conceptualization\nConsider the following random variables:\n\n\n\n\n\n\n\n\n\n\nVariable\nInterpretation\nDensity\nCDF\nSurvival\n\n\n\n\n\\(\\widetilde{T}\\)\nTime to event\n\\(f(t)\\)\n\\(F(t)\\)\n\\(\\overline{F}(t) = 1 - F(t)\\)\n\n\n\\(C\\)\nTime to censoring\n\\(g(c)\\)\n\\(G(c)\\)\n\\(\\overline{G}(c) = 1 - G(c)\\)\n\n\n\nAssume that \\(\\widetilde{T}\\) is independent of \\(C\\), and define \\[\nT = \\min (\\widetilde{T}, C), \\qquad \\Delta = \\mathbf{I}(\\widetilde{T} \\leq C).\n\\] Our random sample is then understood as realizations of the joint variable \\((T, \\Delta)\\)."
+  },
+  {
+    "objectID": "survival.html#illustration",
+    "href": "survival.html#illustration",
+    "title": "A Short Introduction to Survival Analysis",
+    "section": "2.2 Illustration",
+    "text": "2.2 Illustration\nConsider six individuals who enter a 12-month study at different times:\n\n\n\n\n\n\n\n\nSubject\n\\(T_i = t_i\\)\n\\(\\Delta_i = \\delta_i\\)\n\n\n\n\n1\n6\n0\n\n\n2\n11\n0\n\n\n3\n7\n0\n\n\n4\n5\n1\n\n\n5\n7\n0\n\n\n6\n7\n1\n\n\n\nOnly S4 and S6 experience the event. S2 and S5 are censored by the end of the study, while S1 and S3 are censored due to dropout or loss to follow-up."
+  },
+  {
+    "objectID": "survival.html#joint-distribution-of-t-delta",
+    "href": "survival.html#joint-distribution-of-t-delta",
+    "title": "A Short Introduction to Survival Analysis",
+    "section": "2.3 Joint distribution of \\((T, \\Delta)\\)",
+    "text": "2.3 Joint distribution of \\((T, \\Delta)\\)\nTo derive the joint distribution of \\((T, \\Delta)\\), consider \\(\\mathbb{P}[T \\in (t, t+h),\\, \\Delta = \\delta]\\). When the event is observed (\\(\\delta = 1\\)), \\[\n\\mathbb{P}[T \\in (t, t+h),\\, \\Delta = 1]\n= \\mathbb{P}[\\widetilde{T} \\in (t, t+h),\\, C &gt; t]\n\\overset{\\text{ind}}{=} \\{F(t+h) - F(t)\\}\\, \\overline{G}(t).\n\\] When the time is censored (\\(\\delta = 0\\)), \\[\n\\mathbb{P}[T \\in (t, t+h),\\, \\Delta = 0]\n= \\mathbb{P}[C \\in (t, t+h),\\, \\widetilde{T} &gt; t]\n\\overset{\\text{ind}}{=} \\{G(t+h) - G(t)\\}\\, \\overline{F}(t).\n\\]"
+  },
+  {
+    "objectID": "survival.html#likelihood-under-non-informative-censoring",
+    "href": "survival.html#likelihood-under-non-informative-censoring",
+    "title": "A Short Introduction to Survival Analysis",
+    "section": "2.4 Likelihood under non-informative censoring",
+    "text": "2.4 Likelihood under non-informative censoring\nDividing by \\(h\\) and letting \\(h \\to 0\\), we obtain the joint density of \\((T,\\Delta)\\): \\[\nf_{T, \\Delta}(t, \\delta) =\n\\begin{cases}\nf(t)\\, \\overline{G}(t) & \\text{if } \\delta = 1, \\\\\ng(t)\\, \\overline{F}(t) & \\text{if } \\delta = 0.\n\\end{cases}\n\\] Therefore, the likelihood function is \\[\nL(\\boldsymbol{\\theta}) = \\prod_{i=1}^{n} \\left[ f(t_i) \\overline{G}(t_i)\\right]^{\\delta_i} \\left[ g(t_i) \\overline{F}(t_i) \\right]^{1-\\delta_i}.\n\\] If censoring is non-informative (that is, \\(g(t)\\) does not depend on \\(\\boldsymbol{\\theta}\\)), then \\[\nL(\\boldsymbol{\\theta}) \\propto \\prod_{i=1}^{n} f(t_i;\\boldsymbol{\\theta})^{\\delta_i}\\,\n\\overline{F}(t_i;\\boldsymbol{\\theta})^{1-\\delta_i},\n\\] so complete observations contribute through the density and censored ones through the survival function."
+  },
+  {
+    "objectID": "survival.html#example",
+    "href": "survival.html#example",
+    "title": "A Short Introduction to Survival Analysis",
+    "section": "2.5 Example",
+    "text": "2.5 Example\nLet \\(T_i\\) be the time until death of the \\(i\\)-th lung cancer patient, such that \\[\nT_i \\sim \\text{Weibull}(\\alpha, \\lambda_i), \\qquad\n\\lambda_i = \\exp\\{\\beta_0+\\beta_1 \\texttt{sex}_i\\},\n\\] where \\(\\texttt{sex}_i = 1\\) indicates that the \\(i\\)-th patient is female, for \\(i=1, \\ldots, 228\\). The survival and hazard functions are \\[\nS(t \\mid \\texttt{sex}) = \\exp\\{-\\lambda_i t^{\\alpha}\\}, \\qquad\nh(t \\mid \\texttt{sex}) = \\lambda_i \\alpha t^{\\alpha-1}.\n\\] In this model, the effect of the covariate is interpreted through the hazard ratio \\[\n\\frac{h(t \\mid \\texttt{sex}=1)}{h(t \\mid \\texttt{sex}=0)} = \\exp(\\beta_1).\n\\] If \\(\\exp(\\beta_1)&lt;1\\), the instantaneous risk of death is lower for women than for men."
+  },
+  {
+    "objectID": "survival.html#results-and-interpretation",
+    "href": "survival.html#results-and-interpretation",
+    "title": "A Short Introduction to Survival Analysis",
+    "section": "2.6 Results and interpretation",
+    "text": "2.6 Results and interpretation\n\n\n\n\n\n\n\n\n\nParameter\nEstimate\n95% CI\nInterpretation\n\n\n\n\n\\(\\alpha\\)\n1.324\n(1.173, 1.495)\nShape of the distribution\n\n\n\\(\\beta_0\\)\n-7.792\n(-8.780, -6.805)\nIntercept\n\n\n\\(\\beta_1\\)\n-0.524\n(-0.851, -0.197)\nEffect of being female\n\n\n\\(\\exp(\\beta_1)\\)\n0.592\n(0.427, 0.821)\nHazard ratio\n\n\n\nSince \\(\\widehat{\\alpha} &gt; 1\\), the risk of death increases over time. The estimate \\(\\widehat{\\beta}_1=-0.524\\) indicates that women have a significantly lower risk of death, and \\(\\exp(\\widehat{\\beta}_1) = 0.592\\) means that the instantaneous risk for women is 40.8% lower.\nThe Weibull curves reproduce the behavior of the Kaplan–Meier estimator, and the difference between both groups is preserved."
+  },
+  {
+    "objectID": "survival.html#mean-survival-time-and-mean-residual-life",
+    "href": "survival.html#mean-survival-time-and-mean-residual-life",
+    "title": "A Short Introduction to Survival Analysis",
+    "section": "2.7 Mean survival time and mean residual life",
+    "text": "2.7 Mean survival time and mean residual life\nThe mean survival time and the mean residual life are obtained from \\(S(t)\\): \\[\n\\mathbb{E}(T) = \\int_0^{+\\infty} S(t)\\,dt,\n\\qquad\nm(t) = \\mathbb{E}(T-t \\mid T&gt;t) = \\int_t^{+\\infty} \\frac{S(u)}{S(t)}\\,du.\n\\] Considering \\(S(t \\mid \\texttt{sex}) = \\exp\\{-\\lambda_i t^{1.324}\\}\\) with \\(\\lambda_i = \\exp\\{-7.792 - 0.524\\,\\texttt{sex}_i\\}\\), we have \\[\n\\widehat{\\mathbb{E}}(T \\mid \\texttt{sex}) = \\frac{\\Gamma\\left(1 + \\frac{1}{1.324}\\right)}{\\lambda_i^{1/1.324}},\n\\] while \\(\\widehat{m}(365 \\mid \\texttt{sex})\\) is obtained by numerical integration.\n\n\n\n\n\n\n\n\n\nGroup\n\\(\\widehat{\\mathbb{E}}(T)\\)\n\\(\\widehat{m}(365)\\)\nInterpretation\n\n\n\n\nMale\n331 days\n235 days\nThose surviving one year live 235 more days on average\n\n\nFemale\n492 days\n375 days\nThose surviving one year live 375 more days on average"
+  },
+  {
+    "objectID": "survival.html#statistics-and-machine-learning",
+    "href": "survival.html#statistics-and-machine-learning",
+    "title": "A Short Introduction to Survival Analysis",
+    "section": "3.1 Statistics and machine learning",
+    "text": "3.1 Statistics and machine learning\nSurvival analysis methods can be grouped into statistical methods (nonparametric, such as Kaplan–Meier and Nelson–Aalen, semiparametric, such as the Cox model and its time-dependent and regularized versions, and parametric, such as Weibull, Bayesian, penalized and AFT models) and machine learning methods (survival trees, SVM, neural networks, ensembles, and transfer learning).\n\n\n\n\n\nNext, we take an in-depth look at one of the most widely used models in survival analysis."
+  },
+  {
+    "objectID": "survival.html#the-cox-model",
+    "href": "survival.html#the-cox-model",
+    "title": "A Short Introduction to Survival Analysis",
+    "section": "3.2 The Cox model",
+    "text": "3.2 The Cox model\nThe Cox model factors the hazard into a time-varying baseline and a covariate effect: \\[\nh(t \\mid \\mathbf{x}) = h_0(t)\\exp(\\mathbf{x}^{\\top}\\boldsymbol{\\beta}), \\qquad\nS(t \\mid \\mathbf{x}) = S_0(t)^{\\exp(\\mathbf{x}^{\\top}\\boldsymbol{\\beta})},\n\\] where \\(h_0(t)\\) is a baseline hazard and \\(\\boldsymbol{\\beta} \\in \\mathbb{R}^p\\). This implies that the ratio of hazards between any two covariate profiles is constant over time: \\[\n\\frac{h(t \\mid \\mathbf{x}_1)}{h(t \\mid \\mathbf{x}_2)}\n= \\exp\\left\\{(\\mathbf{x}_1 - \\mathbf{x}_2)^{\\top}\\boldsymbol{\\beta}\\right\\}.\n\\] For a binary \\(x_j\\), \\(\\exp(\\beta_j)\\) is the hazard ratio.\nThe following figure shows the types of survival functions that the Cox model can reproduce:"
+  },
+  {
+    "objectID": "survival.html#partial-likelihood",
+    "href": "survival.html#partial-likelihood",
+    "title": "A Short Introduction to Survival Analysis",
+    "section": "3.3 Partial likelihood",
+    "text": "3.3 Partial likelihood\nLet \\(\\mathcal{R}(t_i) = \\{j : t_j \\geq t_i\\}\\) denote the risk set at the observed failure time \\(t_i\\). Given that exactly one failure occurs in \\(\\mathcal{R}(t_i)\\) at \\(t_i\\), the probability that it corresponds to subject \\(i\\) is \\[\nq_i(\\boldsymbol{\\beta})\n= \\frac{\\exp(\\mathbf{x}_i^{\\top}\\boldsymbol{\\beta})}\n{\\sum_{j \\in \\mathcal{R}(t_i)} \\exp(\\mathbf{x}_j^{\\top}\\boldsymbol{\\beta})}.\n\\] The partial likelihood is \\[\nL_p(\\boldsymbol{\\beta}) = \\prod_{i:\\,\\delta_i = 1} q_i(\\boldsymbol{\\beta}).\n\\] The estimator \\(\\widehat{\\boldsymbol{\\beta}} = \\arg\\max_{\\boldsymbol{\\beta}} \\log L_p(\\boldsymbol{\\beta})\\) is consistent and asymptotically normal, with \\[\n\\widehat{\\operatorname{Var}}(\\widehat{\\boldsymbol{\\beta}})\n= \\left[-\\frac{\\partial^2 \\log L_p(\\boldsymbol{\\beta})}{\\partial\\boldsymbol{\\beta}\\,\\partial\\boldsymbol{\\beta}^{\\top}}\\right]^{-1}_{\\boldsymbol{\\beta} = \\widehat{\\boldsymbol{\\beta}}}.\n\\]"
+  },
+  {
+    "objectID": "survival.html#example-lung-cancer-data",
+    "href": "survival.html#example-lung-cancer-data",
+    "title": "A Short Introduction to Survival Analysis",
+    "section": "3.4 Example: lung cancer data",
+    "text": "3.4 Example: lung cancer data\nLet us return to the lung cancer study (\\(n = 228\\)), with \\(\\texttt{sex} = 1\\) for female patients: \\[\nh(t \\mid \\texttt{sex}) = h_0(t)\\exp(\\beta_1\\,\\texttt{sex}).\n\\]\n\n\n\nParameter\nEstimate\n95% CI\n\n\n\n\n\\(\\beta_1\\)\n-0.531\n(-0.862, -0.200)\n\n\n\\(\\exp(\\beta_1)\\)\n0.588\n(0.422, 0.819)\n\n\n\nThe hazard of death for women is 41.2% lower than for men. The Cox-based curve \\(\\widehat{S}_0(t)^{\\exp(\\widehat{\\beta}_1)}\\) closely follows the Kaplan–Meier estimate for women, supporting the proportional hazards assumption."
+  },
+  {
+    "objectID": "survival.html#the-high-dimensional-problem",
+    "href": "survival.html#the-high-dimensional-problem",
+    "title": "A Short Introduction to Survival Analysis",
+    "section": "3.5 The high-dimensional problem",
+    "text": "3.5 The high-dimensional problem\nThe partial log-likelihood under the Cox model is \\[\n\\ell_p(\\boldsymbol{\\beta}) = \\sum_{i=1}^{n} \\delta_i \\left\\{ \\mathbf{x}_i^\\top \\boldsymbol{\\beta} - \\log \\sum_{j \\in \\mathcal{R}(t_i)} \\exp(\\mathbf{x}_j^\\top \\boldsymbol{\\beta}) \\right\\}.\n\\] When \\(p\\) is large compared to the number of observed events, the estimates have very large variances (or may not even exist) and the model overfits the data. One solution is to penalize the size of the coefficients: \\[\n\\widehat{\\boldsymbol{\\beta}}_\\lambda = \\arg\\max_{\\boldsymbol{\\beta}} \\left\\{\\frac{1}{n}\\,\\ell_p(\\boldsymbol{\\beta}) - \\lambda\\, P(\\boldsymbol{\\beta}) \\right\\},\n\\] where \\(P(\\boldsymbol{\\beta}) \\geq 0\\) is a penalty function and \\(\\lambda \\geq 0\\) controls its strength. If \\(\\lambda = 0\\) we recover the usual Cox model, and if \\(\\lambda \\to \\infty\\) all coefficients shrink to zero."
+  },
+  {
+    "objectID": "survival.html#penalty-functions",
+    "href": "survival.html#penalty-functions",
+    "title": "A Short Introduction to Survival Analysis",
+    "section": "3.6 Penalty functions",
+    "text": "3.6 Penalty functions\n\n\n\n\n\n\n\n\nModel\nPenalty \\(\\lambda P(\\boldsymbol{\\beta})\\)\nInterpretation\n\n\n\n\nLasso-Cox\n\\(\\lambda \\sum_{j=1}^{p} \\lvert\\beta_j\\rvert\\)\nSelects variables\n\n\nRidge-Cox\n\\(\\frac{\\lambda}{2} \\sum_{j=1}^{p} \\beta_j^2\\)\nShrinks correlated covariates\n\n\nEN-Cox\n\\(\\lambda \\left[ \\alpha \\sum_{j=1}^{p} \\lvert\\beta_j\\rvert + \\frac{1-\\alpha}{2} \\sum_{j=1}^{p} \\beta_j^2 \\right]\\)\nCombines both effects (\\(0 \\leq \\alpha \\leq 1\\))\n\n\n\nSince the penalty depends on the scale of the covariates, they must be standardized."
+  },
+  {
+    "objectID": "survival.html#variable-selection",
+    "href": "survival.html#variable-selection",
+    "title": "A Short Introduction to Survival Analysis",
+    "section": "3.7 Variable selection",
+    "text": "3.7 Variable selection\nThe penalized problem is equivalent to optimizing \\(\\ell_p(\\boldsymbol{\\beta})\\) subject to \\(P(\\boldsymbol{\\beta}) \\leq s\\). The contour lines of \\(\\ell_p(\\boldsymbol{\\beta})\\) usually touch the Lasso region at a corner, where some coefficients are zero. For this reason, the Lasso is used for variable selection."
+  },
+  {
+    "objectID": "survival.html#estimated-coefficients",
+    "href": "survival.html#estimated-coefficients",
+    "title": "A Short Introduction to Survival Analysis",
+    "section": "3.8 Estimated coefficients",
+    "text": "3.8 Estimated coefficients\nWe now consider all the variables in the lung cancer study and fit both the original and the penalized Cox models to illustrate the shrinkage effect.\n\n\n\n\n\n\n\n\n\nCovariate\nDescription\nCox\nLasso-Cox\n\n\n\n\nage\nAge\n0.098\n0.074\n\n\nsex\nFemale patient\n-0.268\n-0.248\n\n\nph.ecog\nECOG performance score (physician)\n0.538\n0.466\n\n\nph.karno\nKarnofsky score (physician)\n0.287\n0.214\n\n\npat.karno\nKarnofsky score (patient)\n-0.187\n-0.162\n\n\nmeal.cal\nCalories consumed at meals\n0.014\n—\n\n\nwt.loss\nWeight loss in recent months\n-0.191\n-0.160\n\n\n\nThe variable meal.cal is not found to be relevant, as its coefficient is the first to be shrunk to zero."
+  },
+  {
+    "objectID": "survival.html#choosing-lambda",
+    "href": "survival.html#choosing-lambda",
+    "title": "A Short Introduction to Survival Analysis",
+    "section": "3.9 Choosing \\(\\lambda\\)",
+    "text": "3.9 Choosing \\(\\lambda\\)\nThe performance of the penalized estimator depends strongly on \\(\\lambda\\), which is selected by minimizing the cross-validated partial deviance \\[\n\\text{CV}(\\lambda) = -2 \\sum_{k=1}^{K} \\left\\{ \\ell_p\\big(\\widehat{\\boldsymbol{\\beta}}^{(-k)}_\\lambda\\big) - \\ell_p^{(-k)}\\big(\\widehat{\\boldsymbol{\\beta}}^{(-k)}_\\lambda\\big) \\right\\},\n\\] where, \\(\\widehat{\\boldsymbol{\\beta}}^{(-k)}_\\lambda\\) and \\(\\ell_p^{(-k)}\\) are the penalized estimate and the partial log-likelihood computed without the \\(k\\)-th fold. Then, we select the value of \\(\\lambda\\) that minimizes this criterion: \\[\n\\lambda_{\\min} = \\underset{\\lambda \\geq 0}{\\arg\\min} \\; \\text{CV}(\\lambda).\n\\]"
+  },
+  {
+    "objectID": "survival.html#example-lung-cancer-data-1",
+    "href": "survival.html#example-lung-cancer-data-1",
+    "title": "A Short Introduction to Survival Analysis",
+    "section": "3.10 Example: lung cancer data",
+    "text": "3.10 Example: lung cancer data\nWe fit a Lasso-Cox model with seven standardized covariates.\n\n\n\n\n\nAs \\(\\lambda\\) decreases, the covariates enter the model in this order: ph.ecog, sex, pat.karno, wt.loss, age, ph.karno, and meal.cal. The deviance is minimized at \\(\\lambda_{\\min} = 0.010\\).\n\n\n\n\n\n\nNoteFurther reading\n\n\n\nWant another take? Check out these free overviews by other authors.\n\nOverview 1 (PDF)\nOverview 2 (PDF)"
   },
   {
     "objectID": "teaching.html",
     "href": "teaching.html",
     "title": "",
     "section": "",
-    "text": "[Lecturer] Universidad Técnica Federico Santa María (March 2026 — present)\n\nCourses (Undergraduate):\n\n(MAT70725) Probability and Statistics (2026-2),\n(MAT266) Regression Analysis (2026-1)."
+    "text": "[Lecturer] Universidad Técnica Federico Santa María (March 2026 — present)\n\nCourses (Graduate):\n\n(MAT468) Stochastic Simulation (2027-1),\n\nCourses (Undergraduate):\n\n(MAT263) Probability Theory and Stochastic Processes (2027-1),\n(MAT70725) Probability and Statistics (2026-2),\n(MAT266) Regression Analysis (2026-1)."
   },
   {
     "objectID": "teaching.html#current",
     "href": "teaching.html#current",
     "title": "",
     "section": "",
-    "text": "[Lecturer] Universidad Técnica Federico Santa María (March 2026 — present)\n\nCourses (Undergraduate):\n\n(MAT70725) Probability and Statistics (2026-2),\n(MAT266) Regression Analysis (2026-1)."
+    "text": "[Lecturer] Universidad Técnica Federico Santa María (March 2026 — present)\n\nCourses (Graduate):\n\n(MAT468) Stochastic Simulation (2027-1),\n\nCourses (Undergraduate):\n\n(MAT263) Probability Theory and Stochastic Processes (2027-1),\n(MAT70725) Probability and Statistics (2026-2),\n(MAT266) Regression Analysis (2026-1)."
   },
   {
     "objectID": "teaching.html#history",
@@ -77,10 +224,59 @@
     "text": "History\n[Lecturer] Universidad Adolfo Ibáñez (August 2025 — December 2025)\n\nCourses (Undergraduate):\n\nFoundations of Data Science (2025-2).\n\n\n[Lecturer] Pontificia Universidad Católica de Chile (March 2023 — December 2025)\n\nCourses (Undergraduate):\n\nProbability and Statistics (2025-2),\nIntroduction to Data Management and Exploration (2025-1),\nData Analysis (2023-1).\n\n\n[Teaching Assistant] Pontificia Universidad Católica de Chile (August 2022 — June 2024)\n\nCourses (Graduate):\n\nBayesian Statistics (2024-1),\nAdvanced Statistical Methods III (2023-1),\nSurvival Analysis (2025-2, 2023-2, 2022-2).\n\n\n\n\nCourses (Undergraduate):\n\nStochastic Simulation (2024-1),\nStatistical Inference (2023-1),\nSurvival Analysis (2023-2, 2022-2).\n\n\n[Lecturer] Universidad de Concepción (August 2020 — December 2020)\n\nCourses (Undergraduate):\n\nBiostatistics (2020-2),\nInference and Sampling (2020-2).\n\n\n[Teaching Assistant] Universidad de Concepción (March 2018 — July 2020)\n\nCourses (Undergraduate):\n\nStatistics (2020-1),\nStatistics II (2019-2),\nInference and Sampling (2018-2),\nProbability I (2018-1)."
   },
   {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "",
+    "section": "",
+    "text": "Jerez-Lillo, N. , Rodrigues, F., Ferreira, P. & Ramos, P. (2026). Bias reduction and goodness-of-fit in discrete power-law models. Journal of Statistical Computation and Simulation, 1–35. DOI: 10.1080/00949655.2026.2757097\nda Silva, M., Jerez-Lillo, N. , Ferreira, P. & Fiaccone, R. (2026). Geographically weighted regression for overdispersed count data based on the Bell distribution: An application to traffic data in Brazil. Computational Statistics, 41(145). DOI: 10.1007/s00180-026-01814-7\nJerez-Lillo, N. , Romero, I., Quispe, L., Peñaloza, F. & Ramos, P. (2026). A unification approach in semi-parametric piecewise models. Journal of Applied Statistics, 53(15), 3037–3060. DOI: 10.1080/02664763.2026.2621269\nJerez-Lillo, N., Tapia, A., Lachos, V. & Ramos, P. (2025). A new semi-parametric power-law regression model with long-term survival, change point detection and regularization. Statistics in Medicine, 44(6), e70043. DOI: 10.1002/sim.70043\nTojeiro, C., Tomazella, V., Jerez-Lillo, N.  & Ramos, P. (2025). The Defective Beta-Gompertz Distribution for Cure Rate Regression Models. Journal of Statistical Theory and Practice, 19(1), 19. DOI: 10.1007/s42519-025-00434-6\nMoala, F., Moala, A., Jerez-Lillo, N.  & Ramos, P. (2024). Selection of objective priors for Gumbel distribution parameters with application to maximum rainfall data. REVSTAT – Statistical Journal, accepted. DOI: 10.57805/revstat.vi.648\nSoares, V., Jerez-Lillo, N., Ferreira, P. & Ramos, P. (2024). Improved process capability assessment through semiparametric piecewise modeling. Journal of Statistical Computation and Simulation, 94(14), 3063–3092. DOI: 10.1080/00949655.2024.2366364\nRamos, P., Jerez-Lillo, N., Segovia, F., Egbon, O. & Louzada, F. (2024). Power-law distribution in pieces: a semi-parametric approach with change point detection. Statistics and Computing, 34(1), 16. DOI: 10.1007/s11222-023-10336-x\nLagos-Álvarez, B., Jerez-Lillo, N., Navarrete, J.P., Figueroa-Zúñiga, J. & Leiva, V. (2022). A Type I Generalized Logistic Distribution: Solving Its Estimation Problems with a Bayesian Approach and Numerical Applications Based on Simulated and Engineering Data. Symmetry, 14(4), 655. DOI: 10.3390/sym14040655\nJerez-Lillo, N. , Lagos-Álvarez, B., Muñoz Gutiérrez, J., Figueroa-Zúñiga, J. & Leiva, V. (2022). A statistical analysis for the epidemiological surveillance of COVID-19 in Chile. Signa Vitae, 18(2), 19–30. DOI: 10.22514/sv.2021.130\n\n\n Corresponding author."
+  },
+  {
+    "objectID": "research.html#list-of-papers",
+    "href": "research.html#list-of-papers",
+    "title": "",
+    "section": "",
+    "text": "Jerez-Lillo, N. , Rodrigues, F., Ferreira, P. & Ramos, P. (2026). Bias reduction and goodness-of-fit in discrete power-law models. Journal of Statistical Computation and Simulation, 1–35. DOI: 10.1080/00949655.2026.2757097\nda Silva, M., Jerez-Lillo, N. , Ferreira, P. & Fiaccone, R. (2026). Geographically weighted regression for overdispersed count data based on the Bell distribution: An application to traffic data in Brazil. Computational Statistics, 41(145). DOI: 10.1007/s00180-026-01814-7\nJerez-Lillo, N. , Romero, I., Quispe, L., Peñaloza, F. & Ramos, P. (2026). A unification approach in semi-parametric piecewise models. Journal of Applied Statistics, 53(15), 3037–3060. DOI: 10.1080/02664763.2026.2621269\nJerez-Lillo, N., Tapia, A., Lachos, V. & Ramos, P. (2025). A new semi-parametric power-law regression model with long-term survival, change point detection and regularization. Statistics in Medicine, 44(6), e70043. DOI: 10.1002/sim.70043\nTojeiro, C., Tomazella, V., Jerez-Lillo, N.  & Ramos, P. (2025). The Defective Beta-Gompertz Distribution for Cure Rate Regression Models. Journal of Statistical Theory and Practice, 19(1), 19. DOI: 10.1007/s42519-025-00434-6\nMoala, F., Moala, A., Jerez-Lillo, N.  & Ramos, P. (2024). Selection of objective priors for Gumbel distribution parameters with application to maximum rainfall data. REVSTAT – Statistical Journal, accepted. DOI: 10.57805/revstat.vi.648\nSoares, V., Jerez-Lillo, N., Ferreira, P. & Ramos, P. (2024). Improved process capability assessment through semiparametric piecewise modeling. Journal of Statistical Computation and Simulation, 94(14), 3063–3092. DOI: 10.1080/00949655.2024.2366364\nRamos, P., Jerez-Lillo, N., Segovia, F., Egbon, O. & Louzada, F. (2024). Power-law distribution in pieces: a semi-parametric approach with change point detection. Statistics and Computing, 34(1), 16. DOI: 10.1007/s11222-023-10336-x\nLagos-Álvarez, B., Jerez-Lillo, N., Navarrete, J.P., Figueroa-Zúñiga, J. & Leiva, V. (2022). A Type I Generalized Logistic Distribution: Solving Its Estimation Problems with a Bayesian Approach and Numerical Applications Based on Simulated and Engineering Data. Symmetry, 14(4), 655. DOI: 10.3390/sym14040655\nJerez-Lillo, N. , Lagos-Álvarez, B., Muñoz Gutiérrez, J., Figueroa-Zúñiga, J. & Leiva, V. (2022). A statistical analysis for the epidemiological surveillance of COVID-19 in Chile. Signa Vitae, 18(2), 19–30. DOI: 10.22514/sv.2021.130\n\n\n Corresponding author."
+  },
+  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Nixon Jerez Lillo",
     "section": "",
-    "text": "Nixon Jerez Lillo\n\nAssistant Professor · Departamento de Matemática · UTFSM\n\n\n Scholar\nORCID\n GitHub\n\n\nI am an Assistant Professor in the Departamento de Matemática at Universidad Técnica Federico Santa María (UTFSM) since March 2026. My research focused on survival analysis and piecewise models with change point detection.\nIf you have an idea for a research collaboration, feel free to write me."
+    "text": "Nixon Jerez Lillo\n\nAssistant Professor · Departamento de Matemática · UTFSM\n\n\n Scholar\nORCID\n Email\n\n\nI have been an Assistant Professor in the Departamento de Matemática at Universidad Técnica Federico Santa María (UTFSM) since March 2026. My research focuses on survival analysis, the study of the time until an event occurs. If you are curious, take a look at this short introduction.\nBored? Check out my favorite links."
+  },
+  {
+    "objectID": "bookmarks.html",
+    "href": "bookmarks.html",
+    "title": "",
+    "section": "",
+    "text": "A Survival Guide to a PhD blog\nPractical advice on choosing research topics, writing papers and giving talks."
+  },
+  {
+    "objectID": "bookmarks.html#statistics",
+    "href": "bookmarks.html#statistics",
+    "title": "Around the web",
+    "section": "",
+    "text": "STATS 200: Introduction to Statistical Inference course\nLectures 13 and 14 are a good refresher on statistical inference.\n\n\nVideo title video\nOne sentence on why it is worth watching."
+  },
+  {
+    "objectID": "bookmarks.html#programming",
+    "href": "bookmarks.html#programming",
+    "title": "",
+    "section": "Programming",
+    "text": "Programming\n\nAwesome R Packages GitHub\nA curated list of R packages organized by topic, from graphics and regression to spatial statistics."
+  },
+  {
+    "objectID": "bookmarks.html#just-for-fun",
+    "href": "bookmarks.html#just-for-fun",
+    "title": "Around the web",
+    "section": "Just for fun",
+    "text": "Just for fun\n\nPage title page\nOne sentence on why you like it."
+  },
+  {
+    "objectID": "bookmarks.html#research-life",
+    "href": "bookmarks.html#research-life",
+    "title": "",
+    "section": "",
+    "text": "A Survival Guide to a PhD blog\nPractical advice on choosing research topics, writing papers and giving talks."
   }
 ]

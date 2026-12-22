@@ -2,9 +2,14 @@
 
 **\[Lecturer\]** Universidad Técnica Federico Santa María (March 2026 — present)
 
+- Courses (Graduate):
+  - [(MAT468) Stochastic Simulation (2027-1)](https://github.com/njerezlillo/MAT468),
+
+
 - Courses (Undergraduate):
+  - [(MAT263) Probability Theory and Stochastic Processes (2027-1)](https://github.com/njerezlillo/MAT263),
   - (MAT70725) Probability and Statistics (2026-2),
-  - [(MAT266) Regression Analysis (2026-1).](https://github.com/njerezlillo/MAT266)
+  - [(MAT266) Regression Analysis (2026-1)](https://github.com/njerezlillo/MAT266).
 
 ## History {.unlisted .unnumbered}
 

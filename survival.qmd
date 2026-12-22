@@ -1,0 +1,349 @@
+---
+title: "A Short Introduction to Survival Analysis"
+format:
+  html:
+    toc: true
+    toc-depth: 2
+    number-sections: true
+    html-math-method: mathjax
+---
+
+::: {.callout-tip appearance="simple"}
+## Disclaimer
+
+Before you start, some familiarity with statistical inference is recommended. Lectures 13 and 14 of this [course](https://web.stanford.edu/class/stats200/) provide a good refresher.
+:::
+
+# Introduction
+
+## What is survival analysis?
+
+Survival analysis is the branch of statistics that studies the time until an event occurs, such as death, machine failure or a customer cancelling a subscription.
+
+The response variable is a non-negative random variable $T$, and the goal is to describe its distribution and to understand how covariates affect it.
+
+Its defining feature is censoring: for some individuals the event is not observed during the study, but we still have partial information about it.
+
+## Types of censoring
+
+Depending on how much we know about the true event time $T$, a data point can be:
+
+![](figures/survival/censoring-types.svg){fig-align="center" width="60%"}
+
+| Case     | Information       | Data            |
+|----------|-------------------|-----------------|
+| Observed | $T = 6$           | $6$             |
+| Right    | $T > 10$          | $(10, +\infty)$ |
+| Left     | $T \leq 4$        | $(0, 4]$        |
+| Interval | $4 < T \leq 8$    | $(4, 8]$        |
+
+Each data point is an interval $[L_i, R_i]$ containing $T_i$, with $L_i = R_i$ for an observed event, $R_i = +\infty$ for right censoring and $L_i = 0$ for left censoring.
+
+## Survival function
+
+The **survival function** is the probability that an individual does not experience the event by time $t_0$:
+$$
+S(t_0) = \overline{F}(t_0) = \mathbb{P}(T > t_0).
+$$
+
+It is related to the distribution function $F(t)$ and the density function $f(t)$ through
+$$
+S(t) = 1 - F(t), \qquad f(t) = -S'(t).
+$$
+Moreover, $S(t)$ is a monotone decreasing function such that $S(0) = 1$ and $S(+\infty) = 0$.
+
+The figure below illustrates the relationship between the density and survival functions:
+
+![](figures/survival/survival-function.svg){fig-align="center" width="35%"}
+
+## Kaplan–Meier estimator
+
+Consider a sample $\mathcal{D}_n = \{(t_i,\delta_i);\, i=1,\ldots,n\}$ and let $0 = t_0 < t_1 < \cdots < t_k$ be the times at which a failure occurs. For $t_k \leq t$, it can be shown that
+$$
+S(t) = \prod_{i=1}^{k} S(t_i \mid t_{i-1}),
+\qquad \text{where} \qquad S(a \mid b) = \mathbb{P}(T > a \mid T > b).
+$$
+
+This leads to the **Kaplan–Meier estimator**,
+$$
+\widehat{S}_{\text{KM}}(t) = \prod_{i:\, t_i \le t} \left(1 - \frac{d_i}{n_i}\right),
+$$
+where $1 - d_i/n_i$ estimates the probability of surviving beyond $t_i$ given survival beyond $t_{i-1}$, $d_i$ is the number of failures observed at time $t_i$, and $n_i$ is the number of individuals at risk just before $t_i$.
+
+## Hazard function
+
+The **hazard function** is the instantaneous failure rate at time $t$:
+$$
+h(t) = \lim_{\Delta t \to 0^+}\frac{\mathbb{P}(t < T \leq t + \Delta t \mid T > t)}{\Delta t}.
+$$
+
+It is related to the survival and density functions through
+$$
+h(t) = \frac{f(t)}{S(t)} = -\frac{d}{dt} \log S(t).
+$$
+In addition, $h(t) \geq 0$ for all $t \geq 0$, $\int_0^\infty h(t)\, dt = +\infty$, and $h(t)$ uniquely characterizes the distribution of $T$. The model is chosen to reproduce the hazard shape seen in applications. The figure below shows the most common shapes (constant, increasing, decreasing and bathtub):
+
+![](figures/survival/hazard-shapes.svg){fig-align="center" width="45%"}
+
+# Right censoring
+
+## Conceptualization
+
+Consider the following random variables:
+
+| Variable          | Interpretation    | Density | CDF    | Survival                         |
+|-------------------|-------------------|---------|--------|----------------------------------|
+| $\widetilde{T}$   | Time to event     | $f(t)$  | $F(t)$ | $\overline{F}(t) = 1 - F(t)$     |
+| $C$               | Time to censoring | $g(c)$  | $G(c)$ | $\overline{G}(c) = 1 - G(c)$     |
+
+Assume that $\widetilde{T}$ is independent of $C$, and define
+$$
+T = \min (\widetilde{T}, C), \qquad \Delta = \mathbf{I}(\widetilde{T} \leq C).
+$$
+Our random sample is then understood as realizations of the joint variable $(T, \Delta)$.
+
+## Illustration
+
+Consider six individuals who enter a 12-month study at different times:
+
+![](figures/survival/illustration.svg){fig-align="center" width="60%"}
+
+| Subject | $T_i = t_i$ | $\Delta_i = \delta_i$ |
+|:-------:|:-----------:|:---------------------:|
+| 1       | 6           | 0                     |
+| 2       | 11          | 0                     |
+| 3       | 7           | 0                     |
+| 4       | 5           | 1                     |
+| 5       | 7           | 0                     |
+| 6       | 7           | 1                     |
+
+Only S4 and S6 experience the event. S2 and S5 are censored by the end of the study, while S1 and S3 are censored due to dropout or loss to follow-up.
+
+## Joint distribution of $(T, \Delta)$
+
+To derive the joint distribution of $(T, \Delta)$, consider $\mathbb{P}[T \in (t, t+h),\, \Delta = \delta]$. When the event is observed ($\delta = 1$),
+$$
+\mathbb{P}[T \in (t, t+h),\, \Delta = 1]
+= \mathbb{P}[\widetilde{T} \in (t, t+h),\, C > t]
+\overset{\text{ind}}{=} \{F(t+h) - F(t)\}\, \overline{G}(t).
+$$
+When the time is censored ($\delta = 0$),
+$$
+\mathbb{P}[T \in (t, t+h),\, \Delta = 0]
+= \mathbb{P}[C \in (t, t+h),\, \widetilde{T} > t]
+\overset{\text{ind}}{=} \{G(t+h) - G(t)\}\, \overline{F}(t).
+$$
+
+## Likelihood under non-informative censoring
+
+Dividing by $h$ and letting $h \to 0$, we obtain the joint density of $(T,\Delta)$:
+$$
+f_{T, \Delta}(t, \delta) =
+\begin{cases}
+f(t)\, \overline{G}(t) & \text{if } \delta = 1, \\
+g(t)\, \overline{F}(t) & \text{if } \delta = 0.
+\end{cases}
+$$
+Therefore, the likelihood function is
+$$
+L(\boldsymbol{\theta}) = \prod_{i=1}^{n} \left[ f(t_i) \overline{G}(t_i)\right]^{\delta_i} \left[ g(t_i) \overline{F}(t_i) \right]^{1-\delta_i}.
+$$
+If censoring is *non-informative* (that is, $g(t)$ does not depend on $\boldsymbol{\theta}$), then
+$$
+L(\boldsymbol{\theta}) \propto \prod_{i=1}^{n} f(t_i;\boldsymbol{\theta})^{\delta_i}\,
+\overline{F}(t_i;\boldsymbol{\theta})^{1-\delta_i},
+$$
+so complete observations contribute through the density and censored ones through the survival function.
+
+## Example
+
+Let $T_i$ be the time until death of the $i$-th lung cancer patient, such that
+$$
+T_i \sim \text{Weibull}(\alpha, \lambda_i), \qquad
+\lambda_i = \exp\{\beta_0+\beta_1 \texttt{sex}_i\},
+$$
+where $\texttt{sex}_i = 1$ indicates that the $i$-th patient is female, for $i=1, \ldots, 228$. The survival and hazard functions are
+$$
+S(t \mid \texttt{sex}) = \exp\{-\lambda_i t^{\alpha}\}, \qquad
+h(t \mid \texttt{sex}) = \lambda_i \alpha t^{\alpha-1}.
+$$
+In this model, the effect of the covariate is interpreted through the hazard ratio
+$$
+\frac{h(t \mid \texttt{sex}=1)}{h(t \mid \texttt{sex}=0)} = \exp(\beta_1).
+$$
+If $\exp(\beta_1)<1$, the instantaneous risk of death is lower for women than for men.
+
+## Results and interpretation
+
+| Parameter        | Estimate | 95% CI             | Interpretation            |
+|------------------|---------:|--------------------|---------------------------|
+| $\alpha$         | 1.324    | (1.173, 1.495)     | Shape of the distribution |
+| $\beta_0$        | -7.792   | (-8.780, -6.805)   | Intercept                 |
+| $\beta_1$        | -0.524   | (-0.851, -0.197)   | Effect of being female    |
+| $\exp(\beta_1)$  | 0.592    | (0.427, 0.821)     | Hazard ratio              |
+
+Since $\widehat{\alpha} > 1$, the risk of death increases over time. The estimate $\widehat{\beta}_1=-0.524$ indicates that women have a significantly lower risk of death, and $\exp(\widehat{\beta}_1) = 0.592$ means that the instantaneous risk for women is 40.8% lower.
+
+The Weibull curves reproduce the behavior of the Kaplan–Meier estimator, and the difference between both groups is preserved.
+
+![](figures/survival/clase23_fig01.svg){fig-align="center" width="65%"}
+
+## Mean survival time and mean residual life
+
+The mean survival time and the mean residual life are obtained from $S(t)$:
+$$
+\mathbb{E}(T) = \int_0^{+\infty} S(t)\,dt,
+\qquad
+m(t) = \mathbb{E}(T-t \mid T>t) = \int_t^{+\infty} \frac{S(u)}{S(t)}\,du.
+$$
+Considering $S(t \mid \texttt{sex}) = \exp\{-\lambda_i t^{1.324}\}$ with $\lambda_i = \exp\{-7.792 - 0.524\,\texttt{sex}_i\}$, we have
+$$
+\widehat{\mathbb{E}}(T \mid \texttt{sex}) = \frac{\Gamma\left(1 + \frac{1}{1.324}\right)}{\lambda_i^{1/1.324}},
+$$
+while $\widehat{m}(365 \mid \texttt{sex})$ is obtained by numerical integration.
+
+| Group  | $\widehat{\mathbb{E}}(T)$ | $\widehat{m}(365)$ | Interpretation |
+|--------|:------:|:------:|----------------|
+| Male   | 331 days | 235 days | Those surviving one year live 235 more days on average |
+| Female | 492 days | 375 days | Those surviving one year live 375 more days on average |
+
+# Statistical methods
+
+## Statistics and machine learning
+
+Survival analysis methods can be grouped into statistical methods (nonparametric, such as Kaplan–Meier and Nelson–Aalen, semiparametric, such as the Cox model and its time-dependent and regularized versions, and parametric, such as Weibull, Bayesian, penalized and AFT models) and machine learning methods (survival trees, SVM, neural networks, ensembles, and transfer learning).
+
+![](figures/survival/methods-tree.svg){fig-align="center" width="85%"}
+
+Next, we take an in-depth look at one of the most widely used models in survival analysis.
+
+## The Cox model
+
+The Cox model factors the hazard into a time-varying baseline and a covariate effect:
+$$
+h(t \mid \mathbf{x}) = h_0(t)\exp(\mathbf{x}^{\top}\boldsymbol{\beta}), \qquad
+S(t \mid \mathbf{x}) = S_0(t)^{\exp(\mathbf{x}^{\top}\boldsymbol{\beta})},
+$$
+where $h_0(t)$ is a baseline hazard and $\boldsymbol{\beta} \in \mathbb{R}^p$. This implies that the ratio of hazards between any two covariate profiles is constant over time:
+$$
+\frac{h(t \mid \mathbf{x}_1)}{h(t \mid \mathbf{x}_2)}
+= \exp\left\{(\mathbf{x}_1 - \mathbf{x}_2)^{\top}\boldsymbol{\beta}\right\}.
+$$
+For a binary $x_j$, $\exp(\beta_j)$ is the hazard ratio.
+
+The following figure shows the types of survival functions that the Cox model can reproduce:
+
+![](figures/survival/clase24_fig01.svg){fig-align="center" width="50%"}
+
+## Partial likelihood
+
+Let $\mathcal{R}(t_i) = \{j : t_j \geq t_i\}$ denote the risk set at the observed failure time $t_i$. Given that exactly one failure occurs in $\mathcal{R}(t_i)$ at $t_i$, the probability that it corresponds to subject $i$ is
+$$
+q_i(\boldsymbol{\beta})
+= \frac{\exp(\mathbf{x}_i^{\top}\boldsymbol{\beta})}
+{\sum_{j \in \mathcal{R}(t_i)} \exp(\mathbf{x}_j^{\top}\boldsymbol{\beta})}.
+$$
+The partial likelihood is
+$$
+L_p(\boldsymbol{\beta}) = \prod_{i:\,\delta_i = 1} q_i(\boldsymbol{\beta}).
+$$
+The estimator $\widehat{\boldsymbol{\beta}} = \arg\max_{\boldsymbol{\beta}} \log L_p(\boldsymbol{\beta})$ is consistent and asymptotically normal, with
+$$
+\widehat{\operatorname{Var}}(\widehat{\boldsymbol{\beta}})
+= \left[-\frac{\partial^2 \log L_p(\boldsymbol{\beta})}{\partial\boldsymbol{\beta}\,\partial\boldsymbol{\beta}^{\top}}\right]^{-1}_{\boldsymbol{\beta} = \widehat{\boldsymbol{\beta}}}.
+$$
+
+## Example: lung cancer data
+
+Let us return to the lung cancer study ($n = 228$), with $\texttt{sex} = 1$ for female patients:
+$$
+h(t \mid \texttt{sex}) = h_0(t)\exp(\beta_1\,\texttt{sex}).
+$$
+
+| Parameter       | Estimate | 95% CI           |
+|-----------------|---------:|------------------|
+| $\beta_1$       | -0.531   | (-0.862, -0.200) |
+| $\exp(\beta_1)$ | 0.588    | (0.422, 0.819)   |
+
+The hazard of death for women is 41.2% lower than for men. The Cox-based curve $\widehat{S}_0(t)^{\exp(\widehat{\beta}_1)}$ closely follows the Kaplan–Meier estimate for women, supporting the proportional hazards assumption.
+
+![](figures/survival/clase24_fig02.svg){fig-align="center" width="50%"}
+
+## The high-dimensional problem
+
+The partial log-likelihood under the Cox model is
+$$
+\ell_p(\boldsymbol{\beta}) = \sum_{i=1}^{n} \delta_i \left\{ \mathbf{x}_i^\top \boldsymbol{\beta} - \log \sum_{j \in \mathcal{R}(t_i)} \exp(\mathbf{x}_j^\top \boldsymbol{\beta}) \right\}.
+$$
+When $p$ is large compared to the number of observed events, the estimates have very large variances (or may not even exist) and the model overfits the data. One solution is to penalize the size of the coefficients:
+$$
+\widehat{\boldsymbol{\beta}}_\lambda = \arg\max_{\boldsymbol{\beta}} \left\{\frac{1}{n}\,\ell_p(\boldsymbol{\beta}) - \lambda\, P(\boldsymbol{\beta}) \right\},
+$$
+where $P(\boldsymbol{\beta}) \geq 0$ is a penalty function and $\lambda \geq 0$ controls its strength. If $\lambda = 0$ we recover the usual Cox model, and if $\lambda \to \infty$ all coefficients shrink to zero.
+
+## Penalty functions
+
+| Model     | Penalty $\lambda P(\boldsymbol{\beta})$ | Interpretation |
+|-----------|------------------------------------------|----------------|
+| Lasso-Cox | $\lambda \sum_{j=1}^{p} \lvert\beta_j\rvert$ | Selects variables |
+| Ridge-Cox | $\frac{\lambda}{2} \sum_{j=1}^{p} \beta_j^2$ | Shrinks correlated covariates |
+| EN-Cox    | $\lambda \left[ \alpha \sum_{j=1}^{p} \lvert\beta_j\rvert + \frac{1-\alpha}{2} \sum_{j=1}^{p} \beta_j^2 \right]$ | Combines both effects ($0 \leq \alpha \leq 1$) |
+
+Since the penalty depends on the scale of the covariates, they must be standardized.
+
+## Variable selection
+
+The penalized problem is equivalent to optimizing $\ell_p(\boldsymbol{\beta})$ subject to $P(\boldsymbol{\beta}) \leq s$. The contour lines of $\ell_p(\boldsymbol{\beta})$ usually touch the Lasso region at a corner, where some coefficients are zero. For this reason, the Lasso is used for variable selection.
+
+![](figures/survival/lasso-ridge.svg){fig-align="center" width="70%"}
+
+## Estimated coefficients
+
+We now consider all the variables in the lung cancer study and fit both the original and the penalized Cox models to illustrate the shrinkage effect.
+
+| Covariate          | Description                        | Cox    | Lasso-Cox |
+|--------------------|------------------------------------|-------:|----------:|
+| `age`              | Age                                | 0.098  | 0.074     |
+| `sex`              | Female patient                     | -0.268 | -0.248    |
+| `ph.ecog`          | ECOG performance score (physician) | 0.538  | 0.466     |
+| `ph.karno`         | Karnofsky score (physician)        | 0.287  | 0.214     |
+| `pat.karno`        | Karnofsky score (patient)          | -0.187 | -0.162    |
+| `meal.cal`         | Calories consumed at meals         | 0.014  | ---       |
+| `wt.loss`          | Weight loss in recent months       | -0.191 | -0.160    |
+
+The variable `meal.cal` is not found to be relevant, as its coefficient is the first to be shrunk to zero.
+
+## Choosing $\lambda$
+
+The performance of the penalized estimator depends strongly on $\lambda$, which is selected by minimizing the cross-validated partial deviance
+$$
+\text{CV}(\lambda) = -2 \sum_{k=1}^{K} \left\{ \ell_p\big(\widehat{\boldsymbol{\beta}}^{(-k)}_\lambda\big) - \ell_p^{(-k)}\big(\widehat{\boldsymbol{\beta}}^{(-k)}_\lambda\big) \right\},
+$$
+where, $\widehat{\boldsymbol{\beta}}^{(-k)}_\lambda$ and $\ell_p^{(-k)}$ are the penalized estimate and the partial log-likelihood computed without the $k$-th fold. Then, we select the value of $\lambda$ that minimizes this criterion:
+$$
+\lambda_{\min} = \underset{\lambda \geq 0}{\arg\min} \; \text{CV}(\lambda).
+$$
+
+## Example: lung cancer data
+
+We fit a Lasso-Cox model with seven standardized covariates.
+
+![](figures/survival/lasso_cox.svg){fig-align="center" width="90%"}
+
+As $\lambda$ decreases, the covariates enter the model in this order: `ph.ecog`, `sex`, `pat.karno`, `wt.loss`, `age`, `ph.karno`, and `meal.cal`. The deviance is minimized at $\lambda_{\min} = 0.010$.
+
+::: {.callout-note appearance="simple"}
+## Further reading
+
+Want another take? Check out these free overviews by other authors.
+
+- [Overview 1 (PDF)](files/survival/overview1.pdf){download="overview1.pdf"}
+- [Overview 2 (PDF)](files/survival/overview2.pdf){download="overview2.pdf"}
+:::
+
+# References
+
+- Emmert-Streib, F. & Dehmer, M. (2019). Introduction to survival analysis in practice. *Machine Learning and Knowledge Extraction*, 1(3), 1013–1038.
+- Tibshirani, R. (1997). The lasso method for variable selection in the Cox model. *Statistics in Medicine*, 16(4), 385–395.
+- Verweij, P. J. M. & van Houwelingen, H. C. (1993). Cross-validation in survival analysis. *Statistics in Medicine*, 12(24), 2305–2314.
+- Wang, P., Li, Y. & Reddy, C. K. (2019). Machine learning for survival analysis: a survey. *ACM Computing Surveys*, 51(6), 1–36.

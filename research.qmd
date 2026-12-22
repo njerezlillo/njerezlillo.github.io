@@ -4,7 +4,7 @@
 
 2.  da Silva, M., Jerez-Lillo, N. [<i class="bi bi-envelope"></i>]{.footnote-note}, Ferreira, P. & Fiaccone, R. (2026). Geographically weighted regression for overdispersed count data based on the Bell distribution: An application to traffic data in Brazil. *Computational Statistics*, 41(145). [DOI: 10.1007/s00180-026-01814-7](https://doi.org/10.1007/s00180-026-01814-7)
 
-3.  Jerez-Lillo, N. [<i class="bi bi-envelope"></i>]{.footnote-note}, Romero, I., Quispe, L., Peñaloza, F. & Ramos, P. (2026). A unification approach in semi-parametric piecewise models. *Journal of Applied Statistics*, 1–24. [DOI: 10.1080/02664763.2026.2621269](https://doi.org/10.1080/02664763.2026.2621269)
+3.  Jerez-Lillo, N. [<i class="bi bi-envelope"></i>]{.footnote-note}, Romero, I., Quispe, L., Peñaloza, F. & Ramos, P. (2026). A unification approach in semi-parametric piecewise models. *Journal of Applied Statistics*, 53(15), 3037–3060. [DOI: 10.1080/02664763.2026.2621269](https://doi.org/10.1080/02664763.2026.2621269)
 
 4.  Jerez-Lillo, N., Tapia, A., Lachos, V. & Ramos, P. (2025). A new semi-parametric power-law regression model with long-term survival, change point detection and regularization. *Statistics in Medicine*, 44(6), e70043. [DOI: 10.1002/sim.70043](https://doi.org/10.1002/sim.70043)
 

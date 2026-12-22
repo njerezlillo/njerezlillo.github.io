@@ -1,6 +1,8 @@
 project:
   type: website
   output-dir: docs
+  resources:
+    - files/
 
 website:
   title: ""
@@ -22,7 +24,6 @@ website:
         href: https://github.com/njerezlillo
 
   page-footer:
-    left: "Last updated: November 24, 2026"
     right: "Made with [Quarto](https://quarto.org)"
 
 format:

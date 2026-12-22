@@ -1,0 +1,25 @@
+\documentclass[tikz,border=4pt]{standalone}
+\usepackage{amsmath}\usepackage{bm}
+\definecolor{usercolor}{RGB}{30,90,160}\definecolor{aicolor}{RGB}{0,130,120}
+\begin{document}
+\begin{tikzpicture}[x=1.35cm,y=1.35cm]
+\fill[aicolor!25, domain=1:2.5, samples=60, variable=\t] (1,0) -- plot (\t,{2*\t*exp(-\t*\t)}) -- (2.5,0) -- cycle;
+\draw[->] (0,0) -- (2.7,0) node[right] {\scriptsize $t$};
+\draw[->] (0,0) -- (0,1.05) node[above] {\scriptsize $f(t)$};
+\draw[usercolor, thick, domain=0:2.5, samples=80, variable=\t] plot (\t,{2*\t*exp(-\t*\t)});
+\draw[dashed, gray] (1,0) -- (1,0.74);
+\node[below] at (1,0) {\scriptsize $t_0$};
+\draw[aicolor!60!black, ->] (2.05,0.75) node[above] {\scriptsize $\text{Area} = S(t_0)$} -- (1.45,0.2);
+\begin{scope}[yshift=-2.9cm]
+\draw[->] (0,0) -- (2.7,0) node[right] {\scriptsize $t$};
+\draw[->] (0,0) -- (0,1.15) node[above] {\scriptsize $S(t)$};
+\draw[usercolor, thick, domain=0:2.5, samples=80, variable=\t] plot (\t,{exp(-\t*\t)});
+\draw[dashed, gray] (1,0) -- (1,0.368) -- (0,0.368);
+\fill[aicolor!70!black] (1,0.368) circle (1.8pt);
+\node[below] at (1,0) {\scriptsize $t_0$};
+\node[left] at (0,0.368) {\scriptsize $S(t_0)$};
+\node[left] at (0,1) {\scriptsize $1$};
+\draw (-0.04,1) -- (0.04,1);
+\end{scope}
+\end{tikzpicture}
+\end{document}

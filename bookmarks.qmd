@@ -1,0 +1,15 @@
+## Research life
+
+::: {.rec}
+[A Survival Guide to a PhD](https://karpathy.github.io/2016/09/07/phd/) [blog]{.tag}
+
+Practical advice on choosing research topics, writing papers and giving talks.
+:::
+
+## Programming
+
+::: {.rec}
+[Awesome R Packages](https://github.com/R-CoderDotCom/Awesome-R-packages) [GitHub]{.tag}
+
+A curated list of R packages organized by topic, from graphics and regression to spatial statistics.
+:::

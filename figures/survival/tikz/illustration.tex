@@ -1,0 +1,18 @@
+\documentclass[tikz,border=4pt]{standalone}
+\usepackage{amsmath}\usepackage{bm}
+\definecolor{usercolor}{RGB}{30,90,160}\definecolor{aicolor}{RGB}{0,130,120}
+\begin{document}
+\begin{tikzpicture}[x=0.5cm,y=0.45cm]
+\draw[->] (0,0) -- (13,0) node[right] {\scriptsize Months};
+\foreach \x in {0,2,4,6,8,10,12} \draw (\x,0.1) -- (\x,-0.1) node[below] {\scriptsize \x};
+\draw[dashed, gray] (12,0) -- (12,6.8);
+\node[gray, above] at (12,6.8) {\scriptsize End of study};
+\foreach \s/\a/\b/\e in {1/0/6/0, 2/1/12/0, 3/2/9/0, 4/3/8/1, 5/5/12/0, 6/4/11/1}{
+    \node[left] at (-0.3,7-\s) {\scriptsize S\s};
+    \draw[usercolor, thick] (\a,7-\s) -- (\b,7-\s);
+    \fill[usercolor] (\a,7-\s) circle (2pt);
+}
+\foreach \s/\b in {1/6, 2/12, 3/9, 5/12} \fill[red!75!black] (\b,7-\s) circle (3.5pt);
+\foreach \s/\b in {4/8, 6/11} \node[very thick] at (\b,7-\s) {\large $\times$};
+\end{tikzpicture}
+\end{document}

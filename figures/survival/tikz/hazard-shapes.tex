@@ -1,0 +1,19 @@
+\documentclass[tikz,border=4pt]{standalone}
+\usepackage{amsmath}\usepackage{bm}
+\definecolor{usercolor}{RGB}{30,90,160}\definecolor{aicolor}{RGB}{0,130,120}
+\begin{document}
+\begin{tikzpicture}[x=1.3cm,y=1.1cm]
+\draw[->] (0,0) -- (3.2,0) node[right] {\scriptsize $t$};
+\draw[->] (0,0) -- (0,2.2) node[above] {\scriptsize $h(t)$};
+\draw[usercolor, thick] (0,0.8) -- (3,0.8);
+\draw[red!75!black, thick, domain=0:3, samples=60, variable=\t] plot (\t,{0.2+0.55*\t});
+\draw[aicolor, thick, domain=0.12:3, samples=80, variable=\t] plot (\t,{0.45/sqrt(\t)});
+\draw[orange!90!black, thick, domain=0:3, samples=80, variable=\t] plot (\t,{0.35+0.6*(\t-1.5)*(\t-1.5)});
+\begin{scope}[xshift=4.6cm, yshift=1.9cm]
+\foreach \c/\l [count=\i] in {usercolor/Constant, red!75!black/Increasing, aicolor/Decreasing, orange!90!black/Bathtub} {
+  \draw[\c, thick] (0,-0.4*\i) -- (0.4,-0.4*\i);
+  \node[right] at (0.45,-0.4*\i) {\scriptsize \l};
+}
+\end{scope}
+\end{tikzpicture}
+\end{document}
