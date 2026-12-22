@@ -28,7 +28,7 @@ website:
 
 format:
   html:
-    theme: jolla
+    theme: cosmo
     css: styles.css
     toc: true
     mainfont: "Nunito"
